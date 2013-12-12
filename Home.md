@@ -7,8 +7,7 @@ Work in progress..... (feel free to ask what you need on the issue list)
 
 ##Android
 * [Configure Workspace](https://github.com/glob3mobile/g3m/wiki/Configure-Workspace)
-* [Android Application]()
-* [Hello World]
+* [Hello World Application] (https://github.com/glob3mobile/g3m/wiki/Hello-World-Application)
 * [Adding your own data]
 * [Tasks]
 
