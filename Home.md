@@ -2,7 +2,8 @@
 
 ##iOS
 
-Work in progress..... (feel free to ask what you need on the issue list) [list] (https://github.com/glob3mobile/g3m/issues)
+Work in progress..... (feel free to ask what you need on the issue list)
+### [list] (https://github.com/glob3mobile/g3m/issues)
 
 ##Android
 * [Configure Workspace](https://github.com/glob3mobile/g3m/wiki/Configure-Workspace)
