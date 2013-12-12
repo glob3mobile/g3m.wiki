@@ -9,6 +9,12 @@
 
 ![android project](https://dl.dropboxusercontent.com/u/20446978/wikig3m/path.png)  
 
-- Click on Android and add the G3M
+- Click on Android and add the G3MAndroidSDK
 
 ![android project](https://dl.dropboxusercontent.com/u/20446978/wikig3m/library.png)  
+
+##Starting with the app
+
+### The Manifest file
+### The Layout File
+### The Java Code
