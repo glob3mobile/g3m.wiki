@@ -16,6 +16,6 @@
 ##Starting with the app
 
 ### The Manifest file
-Documentation about this file could be find here ![android manifest](http://developer.android.com/guide/topics/manifest/manifest-intro.html)
+Documentation about this file could be find here [Android Manifest File](http://developer.android.com/guide/topics/manifest/manifest-intro.html)
 ### The Layout File
 ### The Java Code
