@@ -16,6 +16,16 @@
 ##Starting with the app
 
 ### The Manifest file
-Documentation about this file could be find here [Android Manifest File](http://developer.android.com/guide/topics/manifest/manifest-intro.html)
+Documentation about this file could be find here: [Android Manifest File](http://developer.android.com/guide/topics/manifest/manifest-intro.html)
+
+For correct work of the g3m apps you must to put on manifest the following labels:
+
+    <uses-feature android:glEsVersion="0x00020000" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.INTERNET/>  
+
+And on the app label:
+ android:largeHeap="true"
+
 ### The Layout File
 ### The Java Code
