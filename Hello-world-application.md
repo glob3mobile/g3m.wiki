@@ -1,4 +1,3 @@
-
 The code of this app can be found on: [Hello World App Code Source](https://github.com/glob3mobile/g3m/tree/purgatory/Android/HelloWorld)
 
 ## Create and android application
@@ -52,7 +51,6 @@ With this code we will have a map in a complete screen, all this stuff is Androi
 In the main activity of your android class:
 
 public class MainActivity extends Activity {
-
 	@Override
 	protected void onCreate(Bundle savedInstanceState) {
 		super.onCreate(savedInstanceState);
@@ -76,7 +74,10 @@ Finally you create the Widget with -->  builder.createWidget();
 
 Finally you add the G3MWidget_Android (This object is an Android View) to your defined layout
 
-Execute your app and you will have:  
+[The Java Class](https://github.com/glob3mobile/g3m/blob/purgatory/Android/HelloWorld/src/com/glob3mobile/helloworld/MainActivity.java)
+
+Execute your app and you will have: 
+ 
 ![Simple Globe](https://dl.dropboxusercontent.com/u/20446978/wikig3m/simpleGlobe.png)
 
 
