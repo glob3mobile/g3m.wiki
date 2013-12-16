@@ -24,8 +24,10 @@ For correct work of the g3m apps you must to put on manifest the following label
     <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
     <uses-permission android:name="android.permission.INTERNET/>  
 
-And on the app label:
+And on the app label:  
  android:largeHeap="true"
 
 ### The Layout File
+You can put the map wherever on the Android app 
+
 ### The Java Code
