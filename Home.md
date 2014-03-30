@@ -13,7 +13,7 @@ Work in progress..... (feel free to ask what you need on the issue list)
 
 ##webGL
 
-* [Configure Workspace](https://github.com/glob3mobile/g3m/wiki/Configure-Workspace-WebGL)
+* [Configure Workspace WebGL](https://github.com/glob3mobile/g3m/wiki/Configure-Workspace-WebGL)
 * [Create WebGl Application , debugging ](https://github.com/glob3mobile/g3m/wiki/Create-app)
 * [Hello World]
 * [Adding your own data]
