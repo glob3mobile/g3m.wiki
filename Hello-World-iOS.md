@@ -24,7 +24,7 @@ Once you created your project some configuration is required.
  - libicucore.dylib
 
 At the end, your Linked Frameworks and Libraries section will look this:
-![linked frameworks and libraries](http://www.glob3mobile.com/wp-content/uploads/2014/09/wiki_frameworks-and-libraries.png)
+![linked frameworks and libraries](http://www.glob3mobile.com/wp-content/uploads/2014/09/wiki_linked-frameworks-and-libraries.png)
 
 ### Build Settings
 Go to the Build Settings section and use the searcher to easily find and set the following options:
