@@ -1,4 +1,6 @@
 # Getting Started
+Work in progress..... (feel free to ask what you need on the issue list)
+### [issue list] (https://github.com/glob3mobile/g3m/issues)
 
 ##iOS
 * [Configure Workspace iOS](https://github.com/glob3mobile/g3m/wiki/Configure-Workspace-iOS)
@@ -19,7 +21,3 @@
 * [Tasks]
 
 ##Conversion Tools
-
-
-Work in progress..... (feel free to ask what you need on the issue list)
-### [list] (https://github.com/glob3mobile/g3m/issues)
