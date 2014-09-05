@@ -43,30 +43,51 @@ Create the main page for your application:
 
 ### Provide a Proxy
 Some map servers are not cross-domain friendly thus you may need a proxy to get your g3m HTML application working. 
+- Create a new package within com.g3m.hello.world one and name it `server.proxy`.
+- Create a new class inside the proxy package called Proxy
+- Implement your own proxy or just copy the one located [here](https://github.com/glob3mobile/g3m/blob/purgatory/WebGL/G3MWebGLDemo/src/org/glob3/mobile/server/proxy/Proxy.java) in this class
+- Remember defining the servlet in the web application descriptor file. Open the `war/WEB-INF/web.xml`file and add the lines precede by ** symbol:
+```
+<?xml version="1.0" encoding="utf-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xmlns="http://java.sun.com/xml/ns/javaee"
+xmlns:web="http://java.sun.com/xml/ns/javaee/web-app_2_5.xsd"
+xsi:schemaLocation="http://java.sun.com/xml/ns/javaee
+http://java.sun.com/xml/ns/javaee/web-app_2_5.xsd" version="2.5">
 
-Tip: Alternatively you may want to develop your own proxy either PHP or JAVA version.
-
-Tip: If you are sure the server you will be using is cross-domain friendly, you can skip this step.
+++	<servlet>
+++	    <servlet-name>Proxy</servlet-name>
+++	    <servlet-class>com.g3m.hello.world.server.proxy.Proxy</servlet-class>
+++	</servlet>
+	
+++	<servlet-mapping>
+++	    <servlet-name>Proxy</servlet-name>
+++	    <url-pattern>/proxy</url-pattern>
+++	</servlet-mapping>
+   
+	<!-- TODO: Optionally add a <welcome-file-list> tag to display a welcome file. -->
+</web-app>
+```
 
 ## Starting with the app
 ### The Layout
-- Define the basic layout on your index page by adding this HTML markup (Add/modify the lines preceded by ** symbol):
+- Define the basic layout on your index page by adding this HTML markup (Add/modify the lines preceded by ++ symbol):
 ```
 <!-- HelloWorld/war/index.html -->
 <!doctype html>
 <html>
   <head>
     <meta http-equiv="content-type" content="text/html; charset=UTF-8">
-    **<title>Hello World</title>
-    **<link type="text/css" rel="stylesheet" href="style/styles.css">
-    **<script type="text/javascript" language="javascript"
-              src="com.g3m.hello.world.HelloWorld/com.g3m.hello.world.HelloWorld.nocache.js"></script>
+++  <title>Hello World</title>
+++  <link type="text/css" rel="stylesheet" href="style/styles.css">
+++  <script type="text/javascript" language="javascript"
+++          src="com.g3m.hello.world.HelloWorld/com.g3m.hello.world.HelloWorld.nocache.js"></script>
   </head>
   <body>
     <iframe src="javascript:''" id="__gwt_historyFrame" tabIndex='-1'
             style="position: absolute; width: 0; height: 0; border: 0"></iframe>
 
-    **<div id="g3mWidgetHolder"></div>
+++  <div id="g3mWidgetHolder"></div>
   </body>
 </html>
 ```
@@ -128,3 +149,6 @@ public class HelloWorldEntryPoint
 }
 ```
 ## Compile and run
+### Compile
+- Google button > GWT Compile... and click on Compile. This way you will get a compilation for deployed mode
+- Run as > Web Application
