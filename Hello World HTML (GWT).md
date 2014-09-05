@@ -46,7 +46,7 @@ Some map servers are not cross-domain friendly thus you may need a proxy to get 
 - Create a new package within com.g3m.hello.world one and name it `server.proxy`.
 - Create a new class inside the proxy package called Proxy
 - Implement your own proxy or just copy the one located [here](https://github.com/glob3mobile/g3m/blob/purgatory/WebGL/G3MWebGLDemo/src/org/glob3/mobile/server/proxy/Proxy.java) in this class
-- Remember defining the servlet in the web application descriptor file. Open the `war/WEB-INF/web.xml`file and add the lines precede by ** symbol:
+- Remember defining the servlet in the web application descriptor file. Open the `war/WEB-INF/web.xml`file and add the lines preceded by ++:
 ```
 <?xml version="1.0" encoding="utf-8"?>
 <web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -69,9 +69,9 @@ http://java.sun.com/xml/ns/javaee/web-app_2_5.xsd" version="2.5">
 </web-app>
 ```
 
-## Starting with the app
+## Starting With The App
 ### The Layout
-- Define the basic layout on your index page by adding this HTML markup (Add/modify the lines preceded by ++ symbol):
+- Define the basic layout on your index page by adding this HTML markup (Add/modify the lines preceded by ++):
 ```
 <!-- HelloWorld/war/index.html -->
 <!doctype html>
@@ -112,7 +112,7 @@ canvas:focus {
 ```
 Tip: Feel free to style your layout as you like. This is just an example of a full screen application
 
-### Inherit modules
+### Inherit Modules
  - Open the module descriptor previously created (HelloWorld.gwt.xml) and add these lines to enable the use of the required modules:
 ```
 <inherits name="com.google.gwt.http.HTTP" />
@@ -148,7 +148,19 @@ public class HelloWorldEntryPoint
    }
 }
 ```
-## Compile and run
+## Compile & Run
 ### Compile
 - Google button > GWT Compile... and click on Compile. This way you will get a compilation for deployed mode
-- Run as > Web Application
+![gwt compile](http://www.glob3mobile.com/wp-content/uploads/2014/09/wiki_gwt-compile.png)
+### Run
+- Right click on HelloWorld project > Run as > Web Application
+![run as web application](http://www.glob3mobile.com/wp-content/uploads/2014/09/wiki_run-as-web-appliction.png)
+- Open the web browser and go to the URL shown on the Development Mode console in Eclipse:
+ - Development mode (previously Hosted mode): `http://127.0.0.1:8888/index.html?gwt.codesvr=127.0.0.1:9997` (Default) 
+ - Production mode (previously Web mode): `http://127.0.0.1:8888/index.html` (Default)
+In Development mode you can debug the application. Learn more about compile and debug GWT [here](http://www.gwtproject.org/doc/latest/DevGuideCompilingAndDebugging.html)
+- Going to `http://127.0.0.1:8888/index.html` URL your browser will show you something like this:
+![hello world html screenshot](http://www.glob3mobile.com/wp-content/uploads/2014/09/wiki_hello-world-html-1024x820.png)
+
+## Project Code
+You can find the full Hello World project [here](https://github.com/glob3mobile/g3m/tree/purgatory/WebGL/HelloWorld)
