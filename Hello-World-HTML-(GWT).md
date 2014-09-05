@@ -50,7 +50,7 @@ Tip: If you are sure the server you will be using is cross-domain friendly, you 
 
 ## Starting with the app
 ### The Layout
-- Define the basic layout on your index page by adding this HTML markup (Add the lines preceded by ** symbol):
+- Define the basic layout on your index page by adding this HTML markup (Add/modify the lines preceded by ** symbol):
 ```
 <!-- HelloWorld/war/index.html -->
 <!doctype html>
@@ -59,8 +59,8 @@ Tip: If you are sure the server you will be using is cross-domain friendly, you 
     <meta http-equiv="content-type" content="text/html; charset=UTF-8">
     **<title>Hello World</title>
     **<link type="text/css" rel="stylesheet" href="style/styles.css">
-    <script type="text/javascript" language="javascript"
-    src="com.g3m.hello.world.HelloWorld/com.g3m.hello.world.HelloWorld.nocache.js"></script>
+    **<script type="text/javascript" language="javascript"
+      src="com.g3m.hello.world.HelloWorld/com.g3m.hello.world.HelloWorld.nocache.js"></script>
   </head>
   <body>
     <iframe src="javascript:''" id="__gwt_historyFrame" tabIndex='-1'
