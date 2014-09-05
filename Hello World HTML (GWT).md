@@ -60,7 +60,7 @@ Tip: If you are sure the server you will be using is cross-domain friendly, you 
     **<title>Hello World</title>
     **<link type="text/css" rel="stylesheet" href="style/styles.css">
     **<script type="text/javascript" language="javascript"
-      src="com.g3m.hello.world.HelloWorld/com.g3m.hello.world.HelloWorld.nocache.js"></script>
+              src="com.g3m.hello.world.HelloWorld/com.g3m.hello.world.HelloWorld.nocache.js"></script>
   </head>
   <body>
     <iframe src="javascript:''" id="__gwt_historyFrame" tabIndex='-1'
