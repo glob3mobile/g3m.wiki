@@ -42,10 +42,11 @@ Go to the Build Settings section and use the searcher to easily find and set the
 - Set G3MWidget_iOS as the custom class of your view
 ![view custom class](http://www.glob3mobile.com/wp-content/uploads/2014/09/wiki_set-custom-class.png)
 - Show the Assistant editor (second button on the right toolbar) and you will get a split screen showing the storyboard on the left and the ViewController header file on the right.
-- Ctrl + click on the view and drag and drop on the view controller view, after `@interface YourPrefixViewController ()` and before `@end` lines to create a reference of your view in your code (IBOutlet). Give a name for the reference on the balloon. Once you click connect you will get this code on your view controller:
+- Ctrl + click on the view and drag and drop on the view controller view, after `@interface HWViewController : UIViewController` and before `@end` lines to create a reference of your view in your code (IBOutlet). Give a name for the reference on the balloon. Once you click connect you will get this code on your view controller:
 `@property (strong, nonatomic) IBOutlet G3MWidget_iOS *g3mWidget;`
 ![adding reference](http://www.glob3mobile.com/wp-content/uploads/2014/09/wiki_drag-and-drop-reference-1024x640.png)
 ![naming the reference](http://www.glob3mobile.com/wp-content/uploads/2014/09/wiki_reference-name-balloon-1024x640.png)
+Tip: Add a class reference to fix the error. Add `@class G3MWidget_iOS;` after `#import <UIKit/UIKit.h>` line.
 
 ### The Layout: iPad storyboard
 - Repeat the same process for the Main_iPad.storyboard.
@@ -60,8 +61,34 @@ You may have a g3m widget on any view you want but for this example we select th
 `G3MBuilder_iOS builder([self g3mWidget]);
 builder.initializeWidget();`
 - You will have to import some classes:
-`#import "G3MWidget_iOS.h"
-#import "G3MBuilder_iOS.hpp"`
+```
+#import "G3MWidget_iOS.h"
+#import "G3MBuilder_iOS.hpp"
+```
+- Add some new methods to get the widget working:
+
+```
+// Start animation when view has appeared
+- (void)viewDidAppear:(BOOL)animated
+{
+  [super viewDidAppear:animated];
+  // Start the glob3 render loop
+  [self.g3mWidget startAnimation];
+}
+// Stop the animation when view has disappeared
+- (void)viewDidDisappear:(BOOL)animated
+{
+  // Stop the glob3 render loop
+  [self.g3mWidget stopAnimation];
+  [super viewDidDisappear:animated];
+}
+// Release property
+- (void)viewDidUnload
+{
+  self.g3mWidget        = nil;
+}
+```
+
 - Save all the files. Clean and build the project.
 - Run the app either on your iOS device or the iOS Simulator and say Hello to your g3m world!
 
