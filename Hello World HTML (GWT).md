@@ -42,11 +42,11 @@ Create the main page for your application:
 ![new css file](http://www.glob3mobile.com/wp-content/uploads/2014/09/wiki_new-styles.png)
 
 ### Provide a Proxy
-Some map server are not cross domain friendly thus you may need a proxy to get your g3m HTML application working. 
+Some map servers are not cross-domain friendly thus you may need a proxy to get your g3m HTML application working. 
 
 Tip: Alternatively you may want to develop your own proxy either PHP or JAVA version.
 
-Tip: If you are sure the server you will be using is cross domain friendly, you can skip this step.
+Tip: If you are sure the server you will be using is cross-domain friendly, you can skip this step.
 
 ## Starting with the app
 ### The Layout
@@ -59,7 +59,8 @@ Tip: If you are sure the server you will be using is cross domain friendly, you 
     <meta http-equiv="content-type" content="text/html; charset=UTF-8">
     **<title>Hello World</title>
     **<link type="text/css" rel="stylesheet" href="style/styles.css">
-    <script type="text/javascript" language="javascript" src=".nocache.js"></script>
+    <script type="text/javascript" language="javascript"
+    src="com.g3m.hello.world.HelloWorld/com.g3m.hello.world.HelloWorld.nocache.js"></script>
   </head>
   <body>
     <iframe src="javascript:''" id="__gwt_historyFrame" tabIndex='-1'
@@ -126,3 +127,4 @@ public class HelloWorldEntryPoint
    }
 }
 ```
+## Compile and run
