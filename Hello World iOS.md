@@ -36,16 +36,21 @@ Go to the Build Settings section and use the searcher to easily find and set the
 - Other Linker Flags: -ObjC
 
 ## Starting with the app
-### The Layout: storyboard
-- Click on the Main_[iPhone/iPad].storyboard on the Project Navigator Panel to open it. 
+### The Layout: iPhone storyboard
+- Click on the Main_iPhone.storyboard on the Project Navigator Panel to open it. 
 - Now click on the view to get it selected and show the Identity inspector (third button on the right panel).
 - Set G3MWidget_iOS as the custom class of your view
 ![view custom class](http://www.glob3mobile.com/wp-content/uploads/2014/09/wiki_set-custom-class.png)
-- Show the Assistant editor (second button on the right toolbar) and you will get a split screen showing the storyboard on the left and the ViewController code on the right.
+- Show the Assistant editor (second button on the right toolbar) and you will get a split screen showing the storyboard on the left and the ViewController header file on the right.
 - Ctrl + click on the view and drag and drop on the view controller view, after `@interface YourPrefixViewController ()` and before `@end` lines to create a reference of your view in your code (IBOutlet). Give a name for the reference on the balloon. Once you click connect you will get this code on your view controller:
 `@property (strong, nonatomic) IBOutlet G3MWidget_iOS *g3mWidget;`
 ![adding reference](http://www.glob3mobile.com/wp-content/uploads/2014/09/wiki_drag-and-drop-reference-1024x640.png)
 ![naming the reference](http://www.glob3mobile.com/wp-content/uploads/2014/09/wiki_reference-name-balloon-1024x566.png)
+
+### The Layout: iPad storyboard
+- Repeat the same process for the Main_iPad.storyboard.
+- This time when referencing the view, drag and drop over the existing property instead of adding a new one.
+![Linking existing reference](http://www.glob3mobile.com/wp-content/uploads/2014/09/wiki_link-existing-reference-1024x640.png)
 
 You may have a g3m widget on any view you want but for this example we select the main view to get a full screen g3m widget.
 
@@ -59,4 +64,3 @@ builder.initializeWidget();`
 #import "G3MBuilder_iOS.hpp"`
 - Save all the files. Clean and build the project.
 - Run the app either on your iOS device or the iOS Simulator and say Hello to your g3m world!
-[img]
