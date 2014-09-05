@@ -15,7 +15,7 @@ Work in progress..... (feel free to ask what you need on the issue list)
 ##webGL
 
 * [Configure Workspace WebGL](https://github.com/glob3mobile/g3m/wiki/Configure-Workspace-WebGL)
-* [Hello World GWT](https://github.com/glob3mobile/g3m/wiki/Hello-World-GWT)
+* [Hello World GWT](https://github.com/glob3mobile/g3m/wiki/Hello-World-HTML-(GWT)
 * [Adding your own data]
 * [Tasks]
 
