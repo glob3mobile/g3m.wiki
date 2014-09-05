@@ -93,3 +93,6 @@ builder.initializeWidget();`
 - Run the app either on your iOS device or the iOS Simulator and say Hello to your g3m world!
 
 ![Hello World running](http://www.glob3mobile.com/wp-content/uploads/2014/09/wiki_HelloWorld-iOS-running-718x1024.png)
+
+## Project code
+You can find the full Hello World project [here](https://github.com/glob3mobile/g3m/tree/purgatory/iOS/HelloWorld)
