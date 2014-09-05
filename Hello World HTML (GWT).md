@@ -151,6 +151,7 @@ public class HelloWorldEntryPoint
 ## Compile & Run
 ### Compile
 - Google button > GWT Compile... and click on Compile. This way you will get a compilation for deployed mode
+
 ![gwt compile](http://www.glob3mobile.com/wp-content/uploads/2014/09/wiki_gwt-compile.png)
 
 ### Run
@@ -160,7 +161,7 @@ public class HelloWorldEntryPoint
  - Development mode (previously Hosted mode): `http://127.0.0.1:8888/index.html?gwt.codesvr=127.0.0.1:9997` (Default) 
  - Production mode (previously Web mode): `http://127.0.0.1:8888/index.html` (Default)
 
-In Development mode you can debug the application. Learn more about compile and debug GWT [here](http://www.gwtproject.org/doc/latest/DevGuideCompilingAndDebugging.html)
+Tip: In Development mode you can debug the application. Learn more about compile and debug GWT [here](http://www.gwtproject.org/doc/latest/DevGuideCompilingAndDebugging.html)
  - Going to `http://127.0.0.1:8888/index.html` URL your browser will show you something like this:
 ![hello world html screenshot](http://www.glob3mobile.com/wp-content/uploads/2014/09/wiki_hello-world-html-1024x820.png)
 
