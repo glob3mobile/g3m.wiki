@@ -24,7 +24,7 @@ For correct work of the g3m apps you must to put on manifest the following label
 
     <uses-feature android:glEsVersion="0x00020000" />
     <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
-    <uses-permission android:name="android.permission.INTERNET/>  
+    <uses-permission android:name="android.permission.INTERNET"/>  
 
 And on the app label:  
  android:largeHeap="true"
