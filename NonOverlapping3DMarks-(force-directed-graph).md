@@ -87,17 +87,23 @@ Lastly, you have to add the renderer to your builder so that it actually gets ca
                                        `Color::fromRGBA(0, 1, 0, .5));`
 
 `//Create marks - an anchor and a node`
+
 `NonOverlapping3DMark *anchor = new NonOverlapping3DMark(anchor_sphere, sphere, Geodetic3D::fromDegrees(0, 0, 2));`
 `NonOverlapping3DMark *node = new NonOverlapping3DMark(sphere, anchor_sphere, Geodetic3D::fromDegrees(4, 0, 2));`
+
 `//add anchor to node`
+
 `node->addAnchor(anchor);`
 
 `//create renderer`
+
 `NonOverlapping3DMarksRenderer *forceGraphRenderer = newNonOverlapping3DMarksRenderer();`
 
 `//add marks to renderer`
+
 `forceGraphRenderer->addMark(node);`
 `forceGraphRenderer->addMark(anchor);`
 
 `//add to builder`
+
 `builder.addRenderer(marksRenderer);`
