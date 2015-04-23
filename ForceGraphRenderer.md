@@ -65,15 +65,12 @@ Lastly, you have to add the renderer to your builder so that it actually gets ca
 
                                                `false,`
 
-                                               `Color::fromRGBA(1, 0, 0, .5));`
+                                               `Color::fromRGBA(1, 0, 0, .5));
+Shape* anchor_sphere = new EllipsoidShape(new Geodetic3D(Angle::fromDegrees(0),
 
-    
+                                                      `Angle::fromDegrees(0),
 
-`Shape* anchor_sphere = new EllipsoidShape(new Geodetic3D(Angle::fromDegrees(0),`
-
-                                                      `Angle::fromDegrees(0),`
-
-                                                      `40),`
+                                                      `40),
 
                                        `ABSOLUTE,`
 
@@ -87,13 +84,10 @@ Lastly, you have to add the renderer to your builder so that it actually gets ca
 
                                        `false,`
 
-                                       `Color::fromRGBA(0, 1, 0, .5));`
-
-`//Create marks - an anchor and a node`
-
-`ForceGraphNode *anchor = new ForceGraphNode(anchor_sphere, sphere, Geodetic3D::fromDegrees(0, 0, 2));`
-
-`ForceGraphNode *node = new ForceGraphNode(sphere, anchor_sphere, Geodetic3D::fromDegrees(4, 0, 2));`
+                                       `Color::fromRGBA(0, 1, 0, .5));
+//Create marks - an anchor and a node`
+ForceGraphNode *anchor = new ForceGraphNode(anchor_sphere, sphere, Geodetic3D::fromDegrees(0, 0, 2));`
+ForceGraphNode *node = new ForceGraphNode(sphere, anchor_sphere, Geodetic3D::fromDegrees(4, 0, 2));`
 
 `//add anchor to node`
 
