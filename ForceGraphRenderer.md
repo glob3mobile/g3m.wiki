@@ -68,16 +68,16 @@ Lastly, you have to add the renderer to your builder so that it actually gets ca
                                               false,
                                               Color::fromRGBA(0, 1, 0, .9));
     //Create marks - an anchor and a node
-ForceGraphNode *anchor = new ForceGraphNode(anchor_sphere, sphere, Geodetic3D::fromDegrees(0, 0, 2));
-ForceGraphNode *node = new ForceGraphNode(sphere, anchor_sphere, Geodetic3D::fromDegrees(4, 0, 2));
+    ForceGraphNode *anchor = new ForceGraphNode(anchor_sphere, sphere, Geodetic3D::fromDegrees(0, 0, 2));
+    ForceGraphNode *node = new ForceGraphNode(sphere, anchor_sphere, Geodetic3D::fromDegrees(4, 0, 2));
 
-//add anchor to node
-node->addAnchor(anchor);
-//create renderer
-ForceGraphRenderer *forceGraphRenderer = new ForceGraphRenderer();
-//add marks to renderer
-forceGraphRenderer->addMark(node);
-forceGraphRenderer->addMark(anchor);
+    //add anchor to node
+    node->addAnchor(anchor);
+    //create renderer
+    ForceGraphRenderer *forceGraphRenderer = new ForceGraphRenderer();
+    //add marks to renderer
+    forceGraphRenderer->addMark(node);
+    forceGraphRenderer->addMark(anchor);
 
-//add to builder
-builder.addRenderer(forceGraphRenderer);
+    //add to builder
+    builder.addRenderer(forceGraphRenderer);
