@@ -11,9 +11,11 @@
 ##Creating the graph - anchors and neighbors
 
 Sets the node’s anchor. A node may only have one anchor at a time. Calling addAnchor will override the previous anchor.
+
 `ForceGraphNode::addAnchor(ForceGraphNode anchor);`
 
 Adds to a node’s list of neighbors. A node may have any number of neighbors. This is equivalent to adding outgoing edges.
+
 `ForceGraphNode::addNeighbor(ForceGraphNode* neighbor);`
 
 ##Creating a Renderer
@@ -45,7 +47,7 @@ Lastly, you have to add the renderer to your builder so that it actually gets ca
 
 `//create some spheres`
 
-`Shape* sphere = new EllipsoidShape(new Geodetic3D(Angle::fromDegrees(0),`
+    `Shape* sphere = new EllipsoidShape(new Geodetic3D(Angle::fromDegrees(0),`
 
                                                               `Angle::fromDegrees(0),`
 
