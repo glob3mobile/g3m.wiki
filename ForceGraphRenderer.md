@@ -46,7 +46,7 @@ Lastly, you have to add the renderer to your builder so that it actually gets ca
 ##Example:
 
     '//create some spheres:
-Shape* sphere = new EllipsoidShape(new Geodetic3D(Angle::fromDegrees(0),
+    Shape* sphere = new EllipsoidShape(new Geodetic3D(Angle::fromDegrees(0),
                                                       Angle::fromDegrees(0),
                                                       40),
                                        ABSOLUTE,
@@ -57,7 +57,7 @@ Shape* sphere = new EllipsoidShape(new Geodetic3D(Angle::fromDegrees(0),
                                        false,
                                        Color::fromRGBA(1, 0, 0, .9));
     
-    Shape* anchor_sphere = new EllipsoidShape(new Geodetic3D(Angle::fromDegrees(0),
+        Shape* anchor_sphere = new EllipsoidShape(new Geodetic3D(Angle::fromDegrees(0),
                                                              Angle::fromDegrees(0),
                                                              40),
                                               ABSOLUTE,
