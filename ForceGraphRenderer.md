@@ -88,8 +88,9 @@ Lastly, you have to add the renderer to your builder so that it actually gets ca
 
 `//Create marks - an anchor and a node`
 
-`ForceGraphNode *anchor = new NonOverlapping3DMark(anchor_sphere, sphere, Geodetic3D::fromDegrees(0, 0, 2));`
-`ForceGraphNode *node = new NonOverlapping3DMark(sphere, anchor_sphere, Geodetic3D::fromDegrees(4, 0, 2));`
+`ForceGraphNode *anchor = new ForceGraphNode(anchor_sphere, sphere, Geodetic3D::fromDegrees(0, 0, 2));`
+
+`ForceGraphNode *node = new ForceGraphNode(sphere, anchor_sphere, Geodetic3D::fromDegrees(4, 0, 2));`
 
 `//add anchor to node`
 
@@ -97,7 +98,7 @@ Lastly, you have to add the renderer to your builder so that it actually gets ca
 
 `//create renderer`
 
-`ForceGraphRenderer *forceGraphRenderer = newNonOverlapping3DMarksRenderer();`
+`ForceGraphRenderer *forceGraphRenderer = new ForceGraphRenderer();`
 
 `//add marks to renderer`
 
