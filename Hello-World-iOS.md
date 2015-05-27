@@ -62,8 +62,8 @@ You may have a g3m widget on any view you want but for this example we select th
 builder.initializeWidget();`
 - You will have to import some classes:
 ```
-#import "G3MWidget_iOS.h"
-#import "G3MBuilder_iOS.hpp"
+#import <G3MiOSSDK/G3MWidget_iOS.h>
+#import <G3MiOSSDK/G3MBuilder_iOS.hpp>
 ```
 - Add some new methods to get the widget working:
 
